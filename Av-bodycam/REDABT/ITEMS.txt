@@ -1,0 +1,12 @@
+ bodycam = {
+    name = 'bodycam',
+    label = 'Body Cam',
+    weight = 500,
+    type = 'item',
+    image = 'bodycam.png',
+    unique = true,
+    useable = true,
+    shouldClose = true,
+    description = 'كاميرا جسم للمواطن'
+ },
+    
